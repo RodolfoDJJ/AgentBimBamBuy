@@ -5,6 +5,7 @@ Agente conversacional desarrollado en **Python** y desplegado en una instancia d
 ![Pantalla principal del agente](AgentePantallaPrincipal.jpg)
 
 
+
 La aplicación utiliza documentos PDF como fuente de conocimiento. La interfaz fue construida con **Streamlit**, las respuestas se generan mediante **Groq** y la lectura de los PDF se realiza con **pypdf**.
 
 ## Tecnologías utilizadas
@@ -122,7 +123,9 @@ http://129.146.64.251:8501/
 2. **¿Qué hago si mi pago fue rechazado?**
 3. **¿Cuál es la garantía que aplica?**
 
-La respuesta dependerá de que esa información exista dentro de los PDF cargados en el proyecto.
+![Pantalla principal del agente](Garantia.jpg)
+![Pantalla principal del agente](Pagos.jpg) 
+![Pantalla principal del agente](Politicas.jpg) 
 
 # Despliegue
 
