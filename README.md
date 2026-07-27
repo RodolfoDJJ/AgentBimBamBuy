@@ -99,7 +99,7 @@ sudo firewall-cmd --permanent --add-port=8501/tcp
 sudo firewall-cmd --reload
 ```
 
-## 8. Ejecutar la aplicación en segundo plano
+## 7. Ejecutar la aplicación en segundo plano
 
 Para mantenerla activa aunque cierres la terminal SSH:
 
@@ -109,7 +109,7 @@ nohup .venv/bin/python -m streamlit run App.py \
   --server.port 8501 \
   > streamlit.log 2>&1 &
 ```
-## 11. Abrir la aplicación
+## 8. Abrir la aplicación
 
 Desde el navegador utiliza la IP pública de la instancia:
 
@@ -124,8 +124,14 @@ http://129.146.64.251:8501/
 3. **¿Cuál es la garantía que aplica?**
 
 ![Pantalla principal del agente](Garantia.jpg)
+---
+
 ![Pantalla principal del agente](Pagos.jpg) 
+---
+
 ![Pantalla principal del agente](Politicas.jpg) 
+---
+
 
 # Despliegue
 
